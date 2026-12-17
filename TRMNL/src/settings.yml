@@ -19,7 +19,7 @@ custom_fields:
   category: travel,custom
   field_type: author_bio
   description: Show opened lifts, slopes and snow report for your favourite ski resort in Europe. This plugin uses data from https://liftradar.eu. Visit that website, find your desired ski resort, copy link to JSON file and put into pulling url in plugin config
-  github_url: https://github.com/mironiasty/trmnl_snow_conditions
+  github_url: https://github.com/LiftRadarEu/trmnl_snow_conditions
 - keyname: resort_url
   name: Resort
   field_type: string
